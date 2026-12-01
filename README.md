@@ -10,7 +10,7 @@
 
 - 🔭 I’m currently working on [Code Crew](https://code-crew-frontend-three.vercel.app/)
 
-- 🌱 I’m currently learning **Three js**
+- 🌱 Check out my portfolio [Aadarsh Dangi](https://www.aadarshdangi.in/)
 
 - 📫 How to reach me **aadarshdangi0001@gmail.com**
 
